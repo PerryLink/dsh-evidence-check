@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-evidence-check-hero-en-dark.webp">
-  <img src="docs/assets/dsh-evidence-check-hero-en-light.webp" width="100%" alt="Banner de dsh-evidence-check: a la izquierda, el nombre del plugin y su valor; a la derecha, una lista de pruebas — una cabecera con caseNo y party, seis columnas y tres filas, con las celdas vacías, el número de prueba repetido y el marcador de posición señalados, y cada una de las siete reglas colgada bajo la columna que lee (EV-006 en la cabecera, EV-005 la única regla entre filas); solo diferencias, el original nunca se modifica">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-en-dark.webp">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-en-light.webp" width="100%" alt="Banner de dsh-evidence-check: a la izquierda, el nombre del plugin y su valor; a la derecha, una lista de pruebas — una cabecera con caseNo y party, seis columnas y tres filas, con las celdas vacías, el número de prueba repetido y el marcador de posición señalados, y cada una de las siete reglas colgada bajo la columna que lee (EV-006 en la cabecera, EV-005 la única regla entre filas); solo diferencias, el original nunca se modifica">
 </picture>
 
 # dsh-evidence-check
@@ -41,11 +41,11 @@ dsh plugin --profile <name> add dsh-evidence-check
 `dsh-evidence-check` lee una lista de pruebas —la cabecera del caso más una fila por prueba— y comprueba la completitud y la coherencia interna de esa lista: que cada prueba lleve nombre y el hecho que pretende probar (`claim`, `exhibitName`), que su `source` esté registrado, que su `form` provenga del vocabulario que usted configure, que `obtainedAt` se pueda analizar y no sea posterior a `submittedAt`, que no se repita ningún `exhibitNo`, que la cabecera declare `caseNo` y `party`, y que no quede ningún marcador de plantilla en la columna del hecho. Devuelve la lista de lo que es incoherente, dónde y qué corregir; no modifica el original, no hace peticiones de red y no llama a ningún modelo. No decide si la prueba es auténtica, si se obtuvo lícitamente o si es pertinente, ni si prueba el hecho, ni si debe admitirse o excluirse: eso lo juzga el tribunal tras el careo.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dsh-evidence-check-flow-v5-dark.svg">
-  <img src="docs/assets/dsh-evidence-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-evidence-check: el material es una lista de pruebas —cabecera y una fila por prueba— con los nombres de columna emparejados sin distinguir mayúsculas, espacios, guiones bajos ni guiones; cada una de las siete reglas cuelga bajo la columna que lee con su check.kind: EV-006 en la cabecera, EV-001 y EV-004 abarcan dos columnas, EV-005 es la única regla entre filas y EV-003 queda en skipped porque values no está configurado; a la derecha, los dos canales del informe —issues localizados por fila y campo con found/expected/fix, y skipped con su motivo—; la escalera inferior indica el tope de gravedad de cada tipo de fundamento">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-flow-v5-dark.svg">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-evidence-check: el material es una lista de pruebas —cabecera y una fila por prueba— con los nombres de columna emparejados sin distinguir mayúsculas, espacios, guiones bajos ni guiones; cada una de las siete reglas cuelga bajo la columna que lee con su check.kind: EV-006 en la cabecera, EV-001 y EV-004 abarcan dos columnas, EV-005 es la única regla entre filas y EV-003 queda en skipped porque values no está configurado; a la derecha, los dos canales del informe —issues localizados por fila y campo con found/expected/fix, y skipped con su motivo—; la escalera inferior indica el tope de gravedad de cada tipo de fundamento">
 </picture>
 
-![dsh-evidence-check: ejecución real de terminal](docs/assets/dsh-evidence-check-demo.gif)
+![dsh-evidence-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-demo.gif)
 
 *Repetición animada de una ejecución real registrada en este repositorio.*
 
