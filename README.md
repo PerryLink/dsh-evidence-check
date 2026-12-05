@@ -7,13 +7,13 @@
 
 # dsh-evidence-check
 
-当前版本 `0.2.16`。
+当前版本 `0.2.17`。
 
 **逐行核对证据清单的齐备、来源、日期与编号——输出「哪一行、哪一栏、差什么」的清单。**
 
 面向律师与诉讼辅助人员的 DeepSeek Harness 检查插件：案件表头加每份证据一行，套用逐条引文的规则包，只列材料内部可以逐条指认的差异，不改原件、不下结论。
 
-最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.1`（2026-11-22）。
+最近一次核验：DeepSeek Harness `dsh-v0.2.3-alpha.4`（2026-12-05）。
 
 [安装](#三步上手) · [配置](#配置) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 

@@ -11,7 +11,9 @@
 
 Un plugin de verificación para DeepSeek Harness, pensado para abogados y equipos de apoyo procesal: entra la cabecera del caso más una fila por prueba, se aplica un paquete de reglas con citas literales y sale la lista de divergencias que el propio material permite señalar —sin tocar el original y sin emitir un veredicto.
 
-Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.1` (2026-11-22).
+Última verificación: DeepSeek Harness.
+
+Última verificación: DeepSeek Harness `dsh-v0.2.3-alpha.4` (2026-12-05).
 
 [Instalar](#instalación-en-tres-pasos) · [Configuración](#configuración) · [FAQ](#faq) · [简体中文](README.md) · [English](README.en.md) · [Español](README.es.md) · [Português](README.pt.md) · [हिन्दी](README.hi.md)
 
