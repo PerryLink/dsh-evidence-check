@@ -262,6 +262,14 @@ A porta `check:citations` exige ainda que cada segmento do excerpt seja encontra
 
 As cláusulas citadas vêm das Providências do Tribunal Popular Supremo sobre a prova no processo civil (Fa Shi [2019] No. 19): artigos 1, 11, 14 e 19, mais os artigos pertinentes à lista entre o 50 e o 57. Os limites confirmados na verificação e as conclusões deliberadamente não tiradas estão em `rules/evidence/`.
 
+## O que ele não faz
+
+- **Não emite parecer de conformidade, jurídico nem de auditoria.** O relatório apenas lista as divergências que consegue apontar linha a linha dentro do material, com o fundamento declarado. Não decide se a prova é autêntica, se foi obtida licitamente, se é pertinente ou se basta para provar o fato, nem se deve ser admitida ou excluída. A conclusão não é do plugin: fica com quem julga no tribunal, após a instrução contraditória.
+- **Não acessa a rede, não chama modelos nem envia materiais.** Toda a conferência roda localmente com o pacote de regras incluído e não lê nada além da entrada que você indicar.
+- **Não altera o material original.** A entrada é tratada como somente leitura: não grava de volta, não renomeia, não exclui e não mexe em nenhuma coluna da sua tabela original.
+- **Cobre apenas as cláusulas declaradas e os critérios configurados.** O que o pacote de regras não declara fica fora; se faltar configuração ou campos, ou se a regra estiver desativada, o item vai para `skipped` com o motivo declarado, em vez de ser dado como aprovado.
+- **Aceita apenas livros em JSON ou YAML.** Não interpreta planilhas do Excel, PDFs nem imagens digitalizadas e não faz OCR — converta antes esse material para JSON ou YAML.
+
 ## Compatibilidade
 
 | Superfície | Estado |

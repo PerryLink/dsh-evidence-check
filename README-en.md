@@ -7,7 +7,7 @@
 
 # dsh-evidence-check
 
-Current version `0.2.21`.
+Current version `0.2.22`.
 
 **Check an exhibit list row by row for completeness, source, dates and numbering — and get back a list of which row, which column, what is missing.**
 
@@ -261,6 +261,14 @@ Rule data lives in `rules/evidence-check.yaml`, separate from the code. Every ru
 The `check:citations` gate further requires every excerpt segment to be found verbatim in the clause-verification record under `rules/evidence/`; `rules/citations-baseline.json` records segments that are not yet traceable, and that baseline may only shrink.
 
 The cited clauses come from the Provisions of the Supreme People's Court on Evidence in Civil Proceedings (Fa Shi [2019] No. 19): Articles 1, 11, 14 and 19, plus the list-relevant articles among Articles 50 to 57. The boundaries confirmed during verification, and the conclusions deliberately not drawn, are recorded in `rules/evidence/`.
+
+## What it does not do
+
+- **It does not issue a compliance, legal, or audit verdict.** The report lists only the discrepancies it can point to line by line inside the material, with their stated basis. It does not decide whether evidence is authentic, lawfully obtained, relevant, or sufficient to prove the fact at issue, and it does not decide whether it should be admitted or excluded. The conclusion stays with the court, after cross-examination at trial.
+- **It does not use the network, call a model, or upload material.** All checking runs locally against the bundled rule pack, and it reads nothing beyond the input you point it at.
+- **It does not modify the source material.** Input is treated as read-only: no writing back, no renaming, no deletion, and no edit to any column of your original table.
+- **It covers only declared clauses and configured thresholds.** Anything the rule pack does not state is out of scope; a rule whose configuration is missing, whose fields are missing, or that is disabled goes into `skipped` with a stated reason instead of being treated as a pass.
+- **It accepts JSON or YAML ledgers only.** It does not parse Excel workbooks, PDFs, or scanned images, and it does no OCR — convert such material to JSON or YAML first.
 
 ## Compatibility
 
