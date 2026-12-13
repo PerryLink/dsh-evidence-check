@@ -45,9 +45,9 @@ O `dsh-evidence-check` lê uma lista de provas —o cabeçalho do processo mais 
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-flow-v5-light.svg" width="100%" alt="Estrutura do dsh-evidence-check: o material é uma lista de provas — cabeçalho e uma linha por prova — com os nomes de coluna comparados sem diferenciar maiúsculas, espaços, sublinhados e hifens; cada uma das sete regras pende sob a coluna que lê, com seu check.kind: EV-006 no cabeçalho, EV-001 e EV-004 abrangem duas colunas, EV-005 é a única regra entre linhas e EV-003 fica em skipped porque values não está configurado; à direita, os dois canais do relatório — issues localizadas por linha e campo com found/expected/fix, e skipped com o motivo —; a escada inferior mostra o teto de gravidade de cada tipo de fundamento">
 </picture>
 
-![dsh-evidence-check: execução real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-demo.gif)
+![dsh-evidence-check: mockup ilustrativo (saída real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-demo.gif)
 
-*Repetição animada de uma execução real registrada neste repositório.*
+*Mockup ilustrativo: quadros animados renderizados a partir da saída real do comando neste repositório (não é uma captura de tela).*
 
 ## Instalação em três passos
 
@@ -121,7 +121,7 @@ lista de provas (JSON/YAML) ──evidence_check──▶ regras EV-001…EV-007
 
 ### Exemplos
 
-Estas são as entradas reais do plugin; instale uma vez e chame uma. A saída abaixo é a execução real do plugin sobre o seu próprio fixture de teste `EV-001`, não uma ilustração.
+Estas são as entradas reais do plugin; instale uma vez e chame uma. A saída abaixo é a mockup ilustrativo (saída real renderizada) do plugin sobre o seu próprio fixture de teste `EV-001`, não uma ilustração.
 
 **Saída detalhada** — ferramenta `evidence_check`, entrada:
 

@@ -45,9 +45,9 @@ dsh plugin --profile <name> add dsh-evidence-check
   <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-flow-v5-light.svg" width="100%" alt="Estructura de dsh-evidence-check: el material es una lista de pruebas —cabecera y una fila por prueba— con los nombres de columna emparejados sin distinguir mayúsculas, espacios, guiones bajos ni guiones; cada una de las siete reglas cuelga bajo la columna que lee con su check.kind: EV-006 en la cabecera, EV-001 y EV-004 abarcan dos columnas, EV-005 es la única regla entre filas y EV-003 queda en skipped porque values no está configurado; a la derecha, los dos canales del informe —issues localizados por fila y campo con found/expected/fix, y skipped con su motivo—; la escalera inferior indica el tope de gravedad de cada tipo de fundamento">
 </picture>
 
-![dsh-evidence-check: ejecución real de terminal](https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-demo.gif)
+![dsh-evidence-check: mockup ilustrativo (salida real renderizada) de terminal](https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-demo.gif)
 
-*Repetición animada de una ejecución real registrada en este repositorio.*
+*Mockup ilustrativo: fotogramas animados renderizados a partir de la salida real del comando en este repositorio (no es una captura de pantalla).*
 
 ## Instalación en tres pasos
 
@@ -121,7 +121,7 @@ lista de pruebas (JSON/YAML) ──evidence_check──▶ reglas EV-001…EV-00
 
 ### Ejemplos
 
-Estas son las entradas reales del plugin; instálelo una vez y llame a una. La salida siguiente es la ejecución real del plugin sobre su propio fixture de prueba `EV-001`, no una ilustración.
+Estas son las entradas reales del plugin; instálelo una vez y llame a una. La salida siguiente es la mockup ilustrativo (salida real renderizada) del plugin sobre su propio fixture de prueba `EV-001`, no una ilustración.
 
 **Salida detallada** — herramienta `evidence_check`, entrada:
 
