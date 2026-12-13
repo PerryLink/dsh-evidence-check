@@ -12,5 +12,39 @@
     "alt": "Animated dsh-evidence-check terminal session",
     "caption": "Illustrative mockup: The same run, assembled line by line.",
     "illustrative": true
+  },
+  {
+    "path": "docs/assets/dsh-evidence-check-tool-card-2026-12-13.png",
+    "kind": "tool-result-card",
+    "alt": "dsh-evidence-check real tool-result card: the evidence_check call expanded in the DeepSeek Harness Web UI",
+    "caption": "Real screenshot: the DSH v0.3.0-rc.1 Web UI rendering the evidence_check tool result from a fixture session built with the tool's real output (1 warn, 1 skipped). Not a mockup.",
+    "real": true,
+    "illustrative": false,
+    "dsh_version": "dsh-v0.3.0-rc.1",
+    "captured_at": "2026-12-13T12:05:00Z",
+    "viewport": "1440x900",
+    "session_id": "toolview-evidence-20261213",
+    "session_fixture_sha256": "318c4a7fa76365d616c9281a828b05643dd88ace63b596ae75f6c4125ac394ab",
+    "session_spec": "recorded under realCaptures[0].session_spec in capture.json",
+    "tool": "evidence_check",
+    "generation_command": "DSH_HOME=<isolated> dsh web --no-open --port <p>  # then node capture-real.mjs <token-url-file> toolview-evidence-20261213 evidence_check docs/assets/dsh-evidence-check-tool-card-2026-12-13.png capture-facts.json",
+    "pipeline_doc": "00-live/fleet-2026-12-13/assets/toolview-capture/README.md",
+    "selectors": {
+      "tool_card": "[data-tool=\"evidence_check\"]",
+      "card_state_ok": "[data-tool=\"evidence_check\"][data-state=\"ok\"]",
+      "expand_turn_process": "button[data-turn-process]",
+      "expand_tool_group": "button[data-process-activity=\"tools\"]",
+      "expand_card": "[data-tool=\"evidence_check\"] [data-disclosure-row]"
+    },
+    "assertions": [
+      "locator([data-tool=\"evidence_check\"]) count == 1",
+      "card data-state == \"ok\"",
+      "card innerText contains \"evidence_check\"",
+      "card innerText contains \"# dsh-evidence-check 检查结果\"",
+      "card output contains \"统计：错误 0 · 提示 1 · 参考 0\"",
+      "card output contains \"### warn（1 条）\""
+    ],
+    "image_sha256": "3050c6b139da2ae2a4ab572560d3490e96b4fc9f081b36ebd9d3575023cea506",
+    "image_bytes": 104014
   }
 ]

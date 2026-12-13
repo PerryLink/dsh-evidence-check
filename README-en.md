@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-en-light.webp" width="100%" alt="dsh-evidence-check banner: left, the plugin name and its value; right, one evidence list — a header declaring caseNo and party, six columns over three rows, with the empty cells, the repeated exhibit number and the placeholder marked, and each of the seven rules hung under the column it reads (EV-006 on the header, EV-005 the only across-row rule); differences only, the original is never modified">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-tool-card-2026-12-13.png" width="100%" alt="dsh-evidence-check real tool-result card: the evidence_check call expanded in the DeepSeek Harness Web UI, showing its input arguments and output report">
 </picture>
+
+<sub>Real screenshot (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): the Web UI rendering of the <code>evidence_check</code> tool result — the material path as input and the tool's genuine Markdown report as output. The session is a fixture built from the real tool output and loaded by the host, not a mockup.</sub>
 
 # dsh-evidence-check
 
-Current version `0.2.22`.
+Current version `0.2.23`.
 
 **Check an exhibit list row by row for completeness, source, dates and numbering — and get back a list of which row, which column, what is missing.**
 
@@ -85,7 +86,7 @@ dsh plugin --profile <name> add dsh-evidence-check
    skipped: 1
    ```
 
-   The sample input is in `samples/quickstart/input/`, the expected output in `samples/quickstart/expected/result.json`, and the first-run terminal screenshot in [`docs/assets/quickstart.png`](docs/assets/quickstart.png).
+   The sample input is in `samples/quickstart/input/`, the expected output in `samples/quickstart/expected/result.json`, and the first-run terminal screenshot in [`docs/assets/quickstart.png`](docs/assets/quickstart.png). The README hero is now a **real screenshot**, `docs/assets/dsh-evidence-check-tool-card-2026-12-13.png`, captured with Playwright after the DSH v0.3.0-rc.1 Web UI rendered a session built from the tool's genuine output by the pipeline in `00-live/fleet-2026-12-13/assets/toolview-capture/` inside an isolated `DSH_HOME`; the generated hero banners stay in `docs/assets/` for external deep links.
 
 **Uninstall**: `dsh plugin --profile <name> remove dsh-evidence-check` (or remove the row from the profile patch).
 

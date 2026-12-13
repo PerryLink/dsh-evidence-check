@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-en-light.webp" width="100%" alt="Banner de dsh-evidence-check: a la izquierda, el nombre del plugin y su valor; a la derecha, una lista de pruebas — una cabecera con caseNo y party, seis columnas y tres filas, con las celdas vacías, el número de prueba repetido y el marcador de posición señalados, y cada una de las siete reglas colgada bajo la columna que lee (EV-006 en la cabecera, EV-005 la única regla entre filas); solo diferencias, el original nunca se modifica">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-tool-card-2026-12-13.png" width="100%" alt="Tarjeta real del resultado de la herramienta dsh-evidence-check: la llamada evidence_check desplegada en la Web UI de DeepSeek Harness, con sus argumentos de entrada y el informe de salida">
 </picture>
+
+<sub>Captura real (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): render de la Web UI del resultado de <code>evidence_check</code> —la ruta de la evidencia como entrada y el informe Markdown real de la herramienta como salida—. La sesión es un fixture construido con la salida real de la herramienta y cargado por el host, no un mockup.</sub>
 
 # dsh-evidence-check
 

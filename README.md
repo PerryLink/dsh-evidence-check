@@ -1,13 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-zh-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-zh-light.webp" width="100%" alt="dsh-evidence-check 配图：左侧是插件名与价值说明；右侧是一份证据清单——表头声明案号与举证方，六栏三行，空栏、重复的证据编号与【待填】占位符都被标出，七条规则分别挂在它读取的那一栏下面（EV-006 在表头，EV-005 是唯一跨行比较的规则）；只列差异，原件只读">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-tool-card-2026-12-13.png" width="100%" alt="dsh-evidence-check 真实工具结果卡片：DeepSeek Harness Web UI 中 evidence_check 工具调用展开后的输入参数与输出核对报告">
 </picture>
+
+<sub>真实截图（2026-12-13，DSH <code>dsh-v0.3.0-rc.1</code>）：Web UI 对 <code>evidence_check</code> 工具结果的真实渲染——输入为材料文件路径，输出为工具真实返回的 Markdown 核对报告。会话由真实工具输出构造成 fixture，再交给宿主读取与渲染，非示意图。</sub>
 
 # dsh-evidence-check
 
-当前版本 `0.2.22`。
+当前版本 `0.2.23`。
 
 **逐行核对证据清单的齐备、来源、日期与编号——输出「哪一行、哪一栏、差什么」的清单。**
 
@@ -89,7 +90,7 @@ dsh plugin --profile <name> add dsh-evidence-check
    skipped: 1
    ```
 
-   样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，首次运行的终端截图见 [`docs/assets/quickstart.png`](docs/assets/quickstart.png)。
+   样例输入在 `samples/quickstart/input/`，期望输出在 `samples/quickstart/expected/result.json`，首次运行的终端截图见 [`docs/assets/quickstart.png`](docs/assets/quickstart.png)。**hero 已换成真实截图** `docs/assets/dsh-evidence-check-tool-card-2026-12-13.png`——由 `00-live/fleet-2026-12-13/assets/toolview-capture/` 的管线在隔离 `DSH_HOME` 中构造真实工具输出会话，再由 DSH v0.3.0-rc.1 Web UI 渲染并 Playwright 截图；程序生成的旧 hero 横幅保留在 `docs/assets/` 供外链使用。
 
 **卸载**：`dsh plugin --profile <name> remove dsh-evidence-check`（或从 profile patch 删掉该行）。
 

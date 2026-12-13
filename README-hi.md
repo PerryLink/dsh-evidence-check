@@ -1,9 +1,10 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-en-dark.webp">
-  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-hero-en-light.webp" width="100%" alt="dsh-evidence-check बैनर: बाईं ओर प्लगइन का नाम और उसका मूल्य; दाईं ओर एक साक्ष्य-सूची — शीर्ष में caseNo और party, छह स्तंभ और तीन पंक्तियाँ, खाली कोष्ठक, दोहराया गया साक्ष्य-क्रमांक और प्लेसहोल्डर चिह्नित, तथा सातों नियम अपने पढ़े जाने वाले स्तंभ के नीचे टँगे हुए (EV-006 शीर्ष पर, EV-005 एकमात्र पंक्ति-पार नियम); केवल अंतर, मूल फ़ाइल कभी नहीं बदलती">
+  <img src="https://raw.githubusercontent.com/PerryLink/dsh-evidence-check/main/docs/assets/dsh-evidence-check-tool-card-2026-12-13.png" width="100%" alt="dsh-evidence-check का वास्तविक टूल-परिणाम कार्ड: DeepSeek Harness Web UI में evidence_check कॉल खुला हुआ, उसके इनपुट आर्ग्युमेंट और आउटपुट रिपोर्ट के साथ">
 </picture>
+
+<sub>वास्तविक स्क्रीनशॉट (2026-12-13, DSH <code>dsh-v0.3.0-rc.1</code>): Web UI में <code>evidence_check</code> टूल-परिणाम का वास्तविक रेंडर — इनपुट में सामग्री फ़ाइल पथ और आउटपुट में टूल की वास्तविक Markdown रिपोर्ट। सत्र वास्तविक टूल आउटपुट से बना fixture है जिसे होस्ट ने पढ़कर रेंडर किया, कोई मॉकअप नहीं।</sub>
 
 # dsh-evidence-check
 
