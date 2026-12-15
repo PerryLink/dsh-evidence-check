@@ -8,7 +8,7 @@
 
 # dsh-evidence-check
 
-Current version `0.2.23`.
+Current version `0.2.24`.
 
 **Check an exhibit list row by row for completeness, source, dates and numbering — and get back a list of which row, which column, what is missing.**
 
