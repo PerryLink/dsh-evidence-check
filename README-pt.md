@@ -160,6 +160,8 @@ Saída:
 | A nossa lista não traz número do processo nem parte que a apresenta no cabeçalho. | `EV-006` lê o cabeçalho e reporta qual de `caseNo` e `party` o material não declara. Verifica a declaração, não se o declarado está correto, e uma declaração em falta é reportada uma só vez para o cabeçalho, não linha a linha. |
 | Que regra reporta `skipped` e por quê? | `EV-003` fá-lo de origem: os seus `values` vêm vazios, ou seja, o vocabulário de formas não está configurado, e o plugin não codifica uma lista de classes de prova porque os processos civil, administrativo e penal não enumeram as mesmas. Preencha `values` com as classes do seu processo e a regra passa a correr; a partir daí verifica apenas que cada célula `form` é uma delas, não a que classe pertence realmente uma prova. |
 
+- **Os relatórios trazem avisos de leitura** — a saída da ferramenta inclui também um campo `warnings` (na vista e em `reportJson`) com avisos não fatais ao ler o material (colunas desconhecidas, datas/horas ilegíveis, campos em falta, etc.); é um vetor vazio quando não há avisos.
+
 ## Configuração
 
 Todos os parâmetros ajustáveis ficam no esquema Schemastery de `src/config.ts`, portanto mudam pelo `cordis.yml` sem editar código; os limites por regra ficam no pacote de regras em `rules/`. São exatamente cinco chaves de configuração, na tabela abaixo; os parâmetros por regra vêm a seguir.
@@ -275,7 +277,7 @@ As cláusulas citadas vêm das Providências do Tribunal Popular Supremo sobre a
 
 | Superfície | Estado |
 |---|---|
-| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.2.0-0 <0.3.0` — verificada para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.3.0` e o host o aplica desde 0.2.1 |
+| Harness | Faixa de peers `>=0.1.2-rc.1 <0.2.0 \|\| >=0.1.5-alpha.1 <0.2.0 \|\| >=0.1.6-0 <0.2.0 \|\| >=0.1.7-0 <0.2.0 \|\| >=0.2.0-0 <0.4.0-0 \|\| >=0.2.1-0 <0.4.0-0 \|\| >=0.2.2-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0 \|\| >=0.3.0-0 <0.4.0-0` — verificada para aceitar tanto `0.2.0-rc.2` quanto `0.2.1-rc.2`. `engines.dsh` é declarado como `>=0.2.1-0 <0.4.0-0 \|\| >=0.2.3-0 <0.4.0-0` e o host o aplica desde 0.2.1 |
 | Node | `^22.19.0 \|\| >=24.0.0` |
 | Plataformas | Todas (ESM puro; sem código nativo, sem rede, sem chamada ao modelo) |
 | Modo de ferramenta | Funciona em `native` e `ptc`; para um conjunto grande de documentos convém `ptc`, assim o custo do esquema é pago uma vez |
