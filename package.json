@@ -1,6 +1,6 @@
 {
   "name": "dsh-evidence-check",
-  "version": "0.2.27",
+  "version": "0.2.28",
   "description": "证据清单齐备性核对插件：按待证事实、来源、形式、取得与提交日期及编号唯一性核对清单自洽并定位差异。",
   "type": "module",
   "main": "lib/index.mjs",
