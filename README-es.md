@@ -5,7 +5,7 @@
 [简体中文](README.md) · [English](README-en.md) · [Español](README-es.md) · [Português](README-pt.md) · [हिन्दी](README-hi.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · Plugin local de solo lectura sin conexión
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25 || >=26.13.1` · Plugin local de solo lectura sin conexión
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -109,7 +109,7 @@ Consulta [docs/configuration.md](docs/configuration.md) para opciones a nivel de
 ## Compatibilidad
 
 - **DeepSeek Harness**: `>=0.4.0-rc.1 <0.5.0-0`
-- **Node.js**: `>=24.9.0 <25` (ESM puro)
+- **Node.js**: `>=24.9.0 <25 || >=26.13.1` (ESM puro)
 - **Base de referencia**: *Provisions of the Supreme People's Court on Evidence in Civil Procedures* (Judicial Interpretation [2019] No. 19)
 
 ## Extensiones y uso avanzado
