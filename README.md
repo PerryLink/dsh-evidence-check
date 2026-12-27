@@ -5,7 +5,7 @@
 [English](README-en.md)
 
 <!-- automd:compat -->
-DeepSeek Harness `>=0.4.0-alpha.1 <0.5.0-0` · Node `>=24.9.0 <25` · 轴1 执行隔离：Plugin Local-Only（插件零外联） · 轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（非 `E2E-Airgapped` 自证，取决于宿主机模型端点）
+DeepSeek Harness `>=0.4.0-rc.1 <0.5.0-0` · Node `>=24.9.0 <25` · 轴1 执行隔离：Plugin Local-Only（插件零外联） · 轴2 端到端数据边界：`Egress: Unknown (Host-Managed)`（非 `E2E-Airgapped` 自证，取决于宿主机模型端点）
 <!-- automd:compat -->
 
 <!-- automd:npm-downloads -->
@@ -59,6 +59,11 @@ node samples/quickstart/run.mjs
 请用 evidence_check 核对 samples/quickstart/input/EV-001-unsafe.json 这份证据清单。
 ```
 
+
+### 从 DSH Desktop 市场安装
+
+所有 PerryLink 插件均可在 DSH Desktop 内置市场中浏览：**市场 → 来源 → 添加来源 → 粘贴** `https://perrylink-dsh-catalog.perrylink.workers.dev/catalog-source.json` **→ 选中**。安装仍需通过市场的 npm 身份校验与你的确认。
+
 ## 核心能力
 
 - **7 条数据驱动证据清单规则（`EV-001`–`EV-007`）**：覆盖证据名称/待证事实必填、来源注明、程序证据形式口径校验（`EV-003`）、取得与提交日期先后关系（`EV-004`）、证据编号唯一性、表头案号与举证方声明以及待证事实栏占位符排查。
@@ -108,7 +113,7 @@ node samples/quickstart/run.mjs
 
 ## 兼容性
 
-- **DeepSeek Harness**：`>=0.4.0-alpha.1 <0.5.0-0`
+- **DeepSeek Harness**：`>=0.4.0-rc.1 <0.5.0-0`
 - **Node.js**：`>=24.9.0 <25`（纯 ESM 模块）
 - **参考依据**：《最高人民法院关于民事诉讼证据的若干规定》（法释〔2019〕19号）
 
